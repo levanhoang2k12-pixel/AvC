@@ -1,10 +1,10 @@
-"""The pastel avocado look of the Control Center, kept in one stylesheet so every page matches."""
+"""AvC's Control Center palette, kept in one stylesheet so every page matches."""
 
 from __future__ import annotations
 
 CREAM = "#FBF6EA"
 PANEL = "#FFFDF6"
-AVOCADO = "#5B8C5A"
+BRAND_GREEN = "#5B8C5A"
 LEAF = "#7FA65B"
 DEEP = "#23402B"
 MUTED = "#6B7A66"
@@ -71,7 +71,7 @@ QMainWindow, #Shell {{
 #MetricValue {{
     font-size: 25px;
     font-weight: 700;
-    color: {AVOCADO};
+    color: {BRAND_GREEN};
 }}
 #MetricLabel {{
     font-size: 12px;
@@ -83,7 +83,7 @@ QMainWindow, #Shell {{
     border-radius: 15px;
     padding: 6px 14px;
     font-weight: 600;
-    color: {AVOCADO};
+    color: {BRAND_GREEN};
 }}
 #StatusPillOff {{
     background: #F3EFE3;
@@ -102,7 +102,7 @@ QPushButton {{
     font-weight: 600;
 }}
 QPushButton:hover {{
-    background: {AVOCADO};
+    background: {BRAND_GREEN};
 }}
 QPushButton:disabled {{
     background: #DFD8C4;
@@ -128,8 +128,8 @@ QCheckBox::indicator {{
     background: #FFFFFF;
 }}
 QCheckBox::indicator:checked {{
-    background: {AVOCADO};
-    border: 1px solid {AVOCADO};
+    background: {BRAND_GREEN};
+    border: 1px solid {BRAND_GREEN};
     image: none;
 }}
 QSlider::groove:horizontal {{
@@ -146,7 +146,7 @@ QSlider::handle:horizontal {{
     height: 15px;
     margin: -6px 0;
     border-radius: 8px;
-    background: {AVOCADO};
+    background: {BRAND_GREEN};
 }}
 QScrollArea {{
     background: transparent;

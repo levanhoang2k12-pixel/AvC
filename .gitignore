@@ -26,3 +26,5 @@ website/dist/
 # OS noise
 Thumbs.db
 .DS_Store
+
+website/

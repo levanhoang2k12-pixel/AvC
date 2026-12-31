@@ -1,58 +1,63 @@
-"""Draws AvC's avocado mark and writes every icon size the app, the shortcut and the site need.
+"""Build AvC's icon family from the supplied rounded-square brand mark.
 
-Run: python tools/branding/make_icons.py
+Run:
+    python tools/branding/make_icons.py
+
+Inputs:
+    assets/avc-logo.png       finished square brand mark (preferred)
+    assets/avc-logo-src.png    original supplied artwork, used only as fallback
+
+Outputs:
+    assets/avc.ico            Windows icon for the app, shortcuts and taskbar
+    assets/brand/avc-192.png
+    assets/brand/avc-256.png
+    assets/brand/avc-512.png
+    assets/brand/avc-1024.png
+    assets/brand/wordmark.png horizontal lockup for the website and README
 """
 
 from __future__ import annotations
 
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "assets" / "brand"
+LOGO = ROOT / "assets" / "avc-logo.png"
+LOGO_FALLBACK = ROOT / "assets" / "avc-logo-src.png"
 ICO = ROOT / "assets" / "avc.ico"
-CANVAS = 1024
 
-LEAF = (127, 166, 91)
-AVOCADO = (91, 140, 90)
-DEEP = (35, 64, 43)
-FLESH = (243, 240, 214)
-RIND = (60, 92, 55)
-PIT = (151, 111, 62)
-LIGHT_LEAF = (168, 198, 134)
+DARK_GREEN = (22, 101, 52, 255)
+MID_GREEN = (22, 163, 74, 255)
+RADIUS_RATIO = 0.24
 
 
-def rounded(draw: ImageDraw.ImageDraw, box, radius: int, fill) -> None:
-    draw.rounded_rectangle(box, radius=radius, fill=fill)
+def rounded_square(mark: Image.Image, size: int) -> Image.Image:
+    """Crop to a centered square and apply a transparent rounded-square mask."""
+    mark = mark.convert("RGBA")
+    side = min(mark.size)
+    left = (mark.width - side) // 2
+    top = (mark.height - side) // 2
+    mark = mark.crop((left, top, left + side, top + side)).resize(
+        (size, size), Image.LANCZOS
+    )
+
+    mask = Image.new("L", (size, size), 0)
+    draw = ImageDraw.Draw(mask)
+    draw.rounded_rectangle(
+        (0, 0, size - 1, size - 1),
+        radius=max(8, int(size * RADIUS_RATIO)),
+        fill=255,
+    )
+    transparent = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    transparent.paste(mark, (0, 0), mask)
+    return transparent
 
 
 def base_mark() -> Image.Image:
-    image = Image.new("RGBA", (CANVAS, CANVAS), (0, 0, 0, 0))
-    draw = ImageDraw.Draw(image)
-    rounded(draw, (0, 0, CANVAS - 1, CANVAS - 1), 220, LEAF)
-    band = Image.new("RGBA", (CANVAS, CANVAS), (0, 0, 0, 0))
-    band_draw = ImageDraw.Draw(band)
-    band_draw.ellipse((-260, 620, CANVAS + 260, CANVAS + 520), fill=(*AVOCADO, 130))
-    image = Image.alpha_composite(image, band.filter(ImageFilter.GaussianBlur(60)))
-    draw = ImageDraw.Draw(image)
-
-    # a pear-shaped half: narrow shoulder, round bottom, dark rind, cream flesh, brown pit
-    draw.ellipse((378, 196, 646, 464), fill=RIND)
-    draw.ellipse((296, 300, 728, 872), fill=RIND)
-    draw.ellipse((400, 220, 624, 444), fill=FLESH)
-    draw.ellipse((320, 322, 704, 848), fill=FLESH)
-    draw.ellipse((398, 528, 626, 756), fill=PIT)
-    draw.ellipse((446, 574, 520, 648), fill=(186, 145, 96))
-
-    # one leaf resting on the shoulder, same family of green so it reads as a leaf
-    leaf = Image.new("RGBA", (CANVAS, CANVAS), (0, 0, 0, 0))
-    leaf_draw = ImageDraw.Draw(leaf)
-    leaf_draw.ellipse((612, 214, 812, 306), fill=LIGHT_LEAF)
-    leaf_draw.line((640, 260, 786, 252), fill=RIND, width=9)
-    leaf = leaf.rotate(-32, center=(712, 260), resample=Image.BICUBIC)
-    image = Image.alpha_composite(image, leaf)
-    return image
+    source = LOGO if LOGO.exists() else LOGO_FALLBACK
+    return rounded_square(Image.open(source), 1024)
 
 
 def write_ico(mark: Image.Image) -> None:
@@ -60,20 +65,23 @@ def write_ico(mark: Image.Image) -> None:
     mark.save(ICO, format="ICO", sizes=[(size, size) for size in sizes])
 
 
-def write_pngs(mark: Image.Image) -> None:
-    for size in (256, 512, 1024):
-        mark.resize((size, size), Image.LANCZOS).save(OUT / f"avc-{size}.png")
-    mark.resize((192, 192), Image.LANCZOS).save(OUT / "avc-192.png")
-
+def write_wordmark(mark: Image.Image) -> None:
     tile = Image.new("RGBA", (1500, 420), (0, 0, 0, 0))
-    icon = mark.resize((300, 300), Image.LANCZOS)
+    icon = rounded_square(mark, 300)
     tile.alpha_composite(icon, (60, 60))
     draw = ImageDraw.Draw(tile)
-    font = ImageFont.truetype("segoeui.ttf", 190)
-    draw.text((420, 70), "AvC", font=font, fill=DEEP)
-    small = ImageFont.truetype("segoeui.ttf", 62)
-    draw.text((428, 268), "Tiny English Learning", font=small, fill=AVOCADO)
+
+    title_font = ImageFont.truetype("segoeuib.ttf", 190)
+    subtitle_font = ImageFont.truetype("segoeui.ttf", 62)
+    draw.text((420, 72), "AvC", font=title_font, fill=DARK_GREEN)
+    draw.text((428, 270), "Tiny English Learning", font=subtitle_font, fill=MID_GREEN)
     tile.save(OUT / "wordmark.png")
+
+
+def write_pngs(mark: Image.Image) -> None:
+    for size in (192, 256, 512, 1024):
+        rounded_square(mark, size).save(OUT / f"avc-{size}.png")
+    write_wordmark(mark)
 
 
 def main() -> None:
