@@ -1,0 +1,3 @@
+# AvC chỉ cần đúng một thư viện ngoài: Qt cho Python.
+# Cài: python -m pip install -r requirements.txt
+PySide6==6.12.0

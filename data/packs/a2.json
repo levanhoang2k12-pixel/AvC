@@ -1,0 +1,3570 @@
+{
+ "format": 1,
+ "level": "A2",
+ "source": "AvC lexicon 1.0: Oxford/CEFR-J word+level tuples + Wiktionary (kaikki) Vietnamese meanings",
+ "license": "CC BY-SA 4.0 (data pack)",
+ "attribution": "Vietnamese meanings are derived from vi.wiktionary.org (Wiktionary) through kaikki.org / wiktextract, licensed CC BY-SA 3.0/4.0; this data pack is a derivative work distributed under CC BY-SA 4.0. CEFR levels reference the Oxford Learner's Word Lists (Oxford 3000 / 5000, Oxford University Press) and the Octanove Vocabulary Profile C1/C2 v1.0 (CC BY-SA 4.0, Open Language Profiles / CEFR-J). AvC bundles only word + level + part-of-speech tuples and one short Vietnamese gloss per word; no dictionary definitions, examples, phonetics or audio are shipped.",
+ "built_at": "2026-11-20",
+ "words": [
+  {
+   "en": "ability",
+   "vi": "Tài năng, tài cán",
+   "pos": "noun"
+  },
+  {
+   "en": "able",
+   "vi": "Có khả năng, có thể",
+   "pos": "adjective"
+  },
+  {
+   "en": "abroad",
+   "vi": "Ở nước ngoài, ra nước ngoài",
+   "pos": "adverb"
+  },
+  {
+   "en": "accept",
+   "vi": "Nhận, chấp nhận, chấp thuận",
+   "pos": "verb"
+  },
+  {
+   "en": "accident",
+   "vi": "Sự rủi ro, tai nạn, tai biến",
+   "pos": "noun"
+  },
+  {
+   "en": "according to",
+   "vi": "Tùy theo, dựa theo",
+   "pos": "preposition"
+  },
+  {
+   "en": "achieve",
+   "vi": "Đạt được, giành được",
+   "pos": "verb"
+  },
+  {
+   "en": "act",
+   "vi": "Hành động",
+   "pos": "verb"
+  },
+  {
+   "en": "active",
+   "vi": "Tích cực, năng động",
+   "pos": "adjective"
+  },
+  {
+   "en": "actually",
+   "vi": "Thực ra, trên thực tế",
+   "pos": "adverb"
+  },
+  {
+   "en": "advantage",
+   "vi": "Thế lợi, lợi thế",
+   "pos": "noun"
+  },
+  {
+   "en": "adventure",
+   "vi": "Phiêu lưu, mạo hiểm, liều",
+   "pos": "noun"
+  },
+  {
+   "en": "advertise",
+   "vi": "Quảng cáo",
+   "pos": "verb"
+  },
+  {
+   "en": "advertisement",
+   "vi": "Mẩu quảng cáo",
+   "pos": "noun"
+  },
+  {
+   "en": "advertising",
+   "vi": "Sự quảng cáo, nghề quảng cáo",
+   "pos": "noun"
+  },
+  {
+   "en": "affect",
+   "vi": "Ảnh hưởng, tác động",
+   "pos": "verb"
+  },
+  {
+   "en": "against",
+   "vi": "Chống lại, ngược lại, phản đối",
+   "pos": "preposition"
+  },
+  {
+   "en": "airline",
+   "vi": "Công ty hàng không",
+   "pos": "noun"
+  },
+  {
+   "en": "alive",
+   "vi": "Sống, còn sống, đang sống",
+   "pos": "adjective"
+  },
+  {
+   "en": "all right",
+   "vi": "Ổn, được, đồng ý",
+   "pos": "adjective"
+  },
+  {
+   "en": "allow",
+   "vi": "Cho phép, để cho",
+   "pos": "verb"
+  },
+  {
+   "en": "almost",
+   "vi": "Hầu (như), gần (như), suýt nữa, tí nữa",
+   "pos": "adverb"
+  },
+  {
+   "en": "alone",
+   "vi": "Một mình, trơ trọi, cô độc, đơn độc",
+   "pos": "adjective"
+  },
+  {
+   "en": "along",
+   "vi": "Theo chiều dài, suốt theo",
+   "pos": "adverb"
+  },
+  {
+   "en": "already",
+   "vi": "Đã, rồi",
+   "pos": "adverb"
+  },
+  {
+   "en": "alternative",
+   "vi": "Lựa chọn khác, phương án thay thế",
+   "pos": "noun"
+  },
+  {
+   "en": "although",
+   "vi": "Dẫu cho, mặc dù",
+   "pos": "conjunction"
+  },
+  {
+   "en": "among",
+   "vi": "Giữa, ở giữa",
+   "pos": "preposition"
+  },
+  {
+   "en": "amount",
+   "vi": "Tổng số",
+   "pos": "noun"
+  },
+  {
+   "en": "ancient",
+   "vi": "Xưa, cổ",
+   "pos": "adjective"
+  },
+  {
+   "en": "ankle",
+   "vi": "Mắt cá chân",
+   "pos": "noun"
+  },
+  {
+   "en": "anybody",
+   "vi": "Người nào, ai",
+   "pos": "pronoun"
+  },
+  {
+   "en": "anywhere",
+   "vi": "Bất kỳ chỗ nào, bất cứ nơi đâu",
+   "pos": "adverb"
+  },
+  {
+   "en": "appear",
+   "vi": "Xuất hiện, hiện ra, ló ra",
+   "pos": "verb"
+  },
+  {
+   "en": "appearance",
+   "vi": "Vẻ ngoài, ngoại hình",
+   "pos": "noun"
+  },
+  {
+   "en": "apply",
+   "vi": "Xin, thỉnh cầu",
+   "pos": "verb"
+  },
+  {
+   "en": "architect",
+   "vi": "Kiến trúc sư",
+   "pos": "noun"
+  },
+  {
+   "en": "architecture",
+   "vi": "Kiểu kiến trúc",
+   "pos": "noun"
+  },
+  {
+   "en": "argue",
+   "vi": "Tranh cãi, tranh luận",
+   "pos": "verb"
+  },
+  {
+   "en": "argument",
+   "vi": "Lý lẽ",
+   "pos": "noun"
+  },
+  {
+   "en": "army",
+   "vi": "Quân đội",
+   "pos": "noun"
+  },
+  {
+   "en": "arrange",
+   "vi": "Sắp xếp, thu xếp",
+   "pos": "verb"
+  },
+  {
+   "en": "arrangement",
+   "vi": "Sự sắp xếp",
+   "pos": "noun"
+  },
+  {
+   "en": "assistant",
+   "vi": "Giúp đỡ, phụ, phó",
+   "pos": "adjective"
+  },
+  {
+   "en": "athlete",
+   "vi": "Vận động viên",
+   "pos": "noun"
+  },
+  {
+   "en": "attack",
+   "vi": "Sự tấn công, sự công kích",
+   "pos": "noun"
+  },
+  {
+   "en": "attend",
+   "vi": "Dự, có mặt",
+   "pos": "verb"
+  },
+  {
+   "en": "attractive",
+   "vi": "Hấp dẫn, lôi cuốn",
+   "pos": "adjective"
+  },
+  {
+   "en": "audience",
+   "vi": "Khán giả, thính giả",
+   "pos": "noun"
+  },
+  {
+   "en": "author",
+   "vi": "Tác giả",
+   "pos": "noun"
+  },
+  {
+   "en": "available",
+   "vi": "Có sẵn, hiện có",
+   "pos": "adjective"
+  },
+  {
+   "en": "average",
+   "vi": "Trung bình",
+   "pos": "adjective"
+  },
+  {
+   "en": "avoid",
+   "vi": "Tránh, tránh xa",
+   "pos": "verb"
+  },
+  {
+   "en": "award",
+   "vi": "Giải thưởng, phần thưởng",
+   "pos": "noun"
+  },
+  {
+   "en": "awful",
+   "vi": "Tệ lắm, kinh khủng",
+   "pos": "adjective"
+  },
+  {
+   "en": "background",
+   "vi": "Bối cảnh, phông nền",
+   "pos": "noun"
+  },
+  {
+   "en": "badly",
+   "vi": "Xấu, tồi, dở, bậy",
+   "pos": "adverb"
+  },
+  {
+   "en": "bar",
+   "vi": "Quầy bar, quán rượu",
+   "pos": "noun"
+  },
+  {
+   "en": "baseball",
+   "vi": "Bóng chày",
+   "pos": "noun"
+  },
+  {
+   "en": "basketball",
+   "vi": "Thể bóng rổ",
+   "pos": "noun"
+  },
+  {
+   "en": "bean",
+   "vi": "Đậu",
+   "pos": "noun"
+  },
+  {
+   "en": "bear",
+   "vi": "Con gấu",
+   "pos": "noun"
+  },
+  {
+   "en": "beat",
+   "vi": "Đánh đập, nện, đấm",
+   "pos": "verb"
+  },
+  {
+   "en": "beef",
+   "vi": "Thịt bò",
+   "pos": "noun"
+  },
+  {
+   "en": "behave",
+   "vi": "Ăn ở, đối xử, cư xử",
+   "pos": "verb"
+  },
+  {
+   "en": "behaviour",
+   "vi": "Hành vi, cách cư xử",
+   "pos": "noun"
+  },
+  {
+   "en": "belong",
+   "vi": "Thuộc về, của, thuộc quyền sở hữu",
+   "pos": "verb"
+  },
+  {
+   "en": "belt",
+   "vi": "Dây lưng, thắt lưng",
+   "pos": "noun"
+  },
+  {
+   "en": "benefit",
+   "vi": "Lợi, lợi ích",
+   "pos": "noun"
+  },
+  {
+   "en": "billion",
+   "vi": "Tỷ",
+   "pos": "number"
+  },
+  {
+   "en": "bin",
+   "vi": "Thùng rác, thùng",
+   "pos": "noun"
+  },
+  {
+   "en": "biology",
+   "vi": "Sinh vật học",
+   "pos": "noun"
+  },
+  {
+   "en": "birth",
+   "vi": "Sự sinh đẻ",
+   "pos": "noun"
+  },
+  {
+   "en": "biscuit",
+   "vi": "Bánh quy, bích quy",
+   "pos": "noun"
+  },
+  {
+   "en": "bit",
+   "vi": "Một chút, mẩu nhỏ",
+   "pos": "noun"
+  },
+  {
+   "en": "blank",
+   "vi": "Trống, để trắng",
+   "pos": "adjective"
+  },
+  {
+   "en": "blood",
+   "vi": "Máu, huyết",
+   "pos": "noun"
+  },
+  {
+   "en": "blow",
+   "vi": "Thổi, thổi bay",
+   "pos": "verb"
+  },
+  {
+   "en": "board",
+   "vi": "Bảng, tấm ván",
+   "pos": "noun"
+  },
+  {
+   "en": "boil",
+   "vi": "Luộc, đun sôi",
+   "pos": "verb"
+  },
+  {
+   "en": "bone",
+   "vi": "Xương",
+   "pos": "noun"
+  },
+  {
+   "en": "borrow",
+   "vi": "Vay, mượn",
+   "pos": "verb"
+  },
+  {
+   "en": "boss",
+   "vi": "Ông chủ, thủ trưởng",
+   "pos": "noun"
+  },
+  {
+   "en": "bottom",
+   "vi": "Cuối, cuối cùng, thấp nhất",
+   "pos": "adjective"
+  },
+  {
+   "en": "bowl",
+   "vi": "Cái bát, cái tô",
+   "pos": "noun"
+  },
+  {
+   "en": "brain",
+   "vi": "Óc, não",
+   "pos": "noun"
+  },
+  {
+   "en": "bridge",
+   "vi": "Cái cầu",
+   "pos": "noun"
+  },
+  {
+   "en": "bright",
+   "vi": "Sáng, sáng chói",
+   "pos": "adjective"
+  },
+  {
+   "en": "brilliant",
+   "vi": "Tài giỏi, lỗi lạc",
+   "pos": "adjective"
+  },
+  {
+   "en": "broken",
+   "vi": "Gãy, bể",
+   "pos": "adjective"
+  },
+  {
+   "en": "brush",
+   "vi": "Bàn chải",
+   "pos": "noun"
+  },
+  {
+   "en": "burn",
+   "vi": "Cháy",
+   "pos": "verb"
+  },
+  {
+   "en": "businessman",
+   "vi": "Nhà kinh doanh, thương gia",
+   "pos": "noun"
+  },
+  {
+   "en": "button",
+   "vi": "Cái nút, cái núm, cái bấm",
+   "pos": "noun"
+  },
+  {
+   "en": "camp",
+   "vi": "Trại, chỗ cắm trại, hạ trại",
+   "pos": "noun"
+  },
+  {
+   "en": "camping",
+   "vi": "Sự cắm trại",
+   "pos": "noun"
+  },
+  {
+   "en": "care",
+   "vi": "Trông nom, chăm sóc, nuôi nấng",
+   "pos": "noun"
+  },
+  {
+   "en": "careful",
+   "vi": "Cẩn thận, thận trọng, biết giữ gìn",
+   "pos": "adjective"
+  },
+  {
+   "en": "carefully",
+   "vi": "Cẩn thận, chu đáo",
+   "pos": "adverb"
+  },
+  {
+   "en": "carpet",
+   "vi": "Tấm thảm",
+   "pos": "noun"
+  },
+  {
+   "en": "cartoon",
+   "vi": "Phim hoạt hình, tranh vẽ",
+   "pos": "noun"
+  },
+  {
+   "en": "case",
+   "vi": "Trường hợp, ca",
+   "pos": "noun"
+  },
+  {
+   "en": "cash",
+   "vi": "Tiền, tiền mặt",
+   "pos": "noun"
+  },
+  {
+   "en": "castle",
+   "vi": "Lâu đài",
+   "pos": "noun"
+  },
+  {
+   "en": "catch",
+   "vi": "Bắt, chụp lấy, kịp",
+   "pos": "verb"
+  },
+  {
+   "en": "cause",
+   "vi": "Nguyên nhân, nguyên do, căn nguyên",
+   "pos": "noun"
+  },
+  {
+   "en": "celebrate",
+   "vi": "Kỷ niệm, làm lễ kỷ niệm",
+   "pos": "verb"
+  },
+  {
+   "en": "celebrity",
+   "vi": "Nhân vật có danh tiếng",
+   "pos": "noun"
+  },
+  {
+   "en": "certain",
+   "vi": "Chắc, chắc chắn",
+   "pos": "adjective"
+  },
+  {
+   "en": "certainly",
+   "vi": "Chắc, nhất định",
+   "pos": "adverb"
+  },
+  {
+   "en": "chance",
+   "vi": "Cơ hội, sự tình cờ",
+   "pos": "noun"
+  },
+  {
+   "en": "character",
+   "vi": "Đặc tính, đặc điểm, nét đặc sắc",
+   "pos": "noun"
+  },
+  {
+   "en": "charity",
+   "vi": "Hội từ thiện, tổ chức cứu tế",
+   "pos": "noun"
+  },
+  {
+   "en": "chat",
+   "vi": "Bàn chuyện, tán gẫu, trò chuyện",
+   "pos": "noun"
+  },
+  {
+   "en": "chef",
+   "vi": "Đầu bếp",
+   "pos": "noun"
+  },
+  {
+   "en": "chemistry",
+   "vi": "Ngành hoá học, môn hoá học, hoá học",
+   "pos": "noun"
+  },
+  {
+   "en": "chip",
+   "vi": "Khoai tây chiên",
+   "pos": "noun"
+  },
+  {
+   "en": "choice",
+   "vi": "Sự lựa chọn",
+   "pos": "noun"
+  },
+  {
+   "en": "church",
+   "vi": "Nhà thờ",
+   "pos": "noun"
+  },
+  {
+   "en": "cigarette",
+   "vi": "Điếu thuốc lá",
+   "pos": "noun"
+  },
+  {
+   "en": "circle",
+   "vi": "Đường tròn, vòng tròn",
+   "pos": "noun"
+  },
+  {
+   "en": "classical",
+   "vi": "Cổ điển, không hoa mỹ",
+   "pos": "adjective"
+  },
+  {
+   "en": "clear",
+   "vi": "Sáng sủa, dễ hiểu",
+   "pos": "adjective"
+  },
+  {
+   "en": "clearly",
+   "vi": "Rõ ràng, dễ thấy",
+   "pos": "adverb"
+  },
+  {
+   "en": "clever",
+   "vi": "Lanh lợi, thông minh, khôn khéo",
+   "pos": "adjective"
+  },
+  {
+   "en": "climate",
+   "vi": "Khí hậu, thời tiết",
+   "pos": "noun"
+  },
+  {
+   "en": "closed",
+   "vi": "Không cởi mở, khép kín",
+   "pos": "adjective"
+  },
+  {
+   "en": "clothing",
+   "vi": "Quần áo, y phục",
+   "pos": "noun"
+  },
+  {
+   "en": "cloud",
+   "vi": "Mây, đám mây",
+   "pos": "noun"
+  },
+  {
+   "en": "coach",
+   "vi": "Huấn luyện viên",
+   "pos": "noun"
+  },
+  {
+   "en": "coast",
+   "vi": "Bờ biển",
+   "pos": "noun"
+  },
+  {
+   "en": "code",
+   "vi": "Mã, mật mã",
+   "pos": "noun"
+  },
+  {
+   "en": "colleague",
+   "vi": "Bạn đồng nghiệp, bạn đồng sự",
+   "pos": "noun"
+  },
+  {
+   "en": "collect",
+   "vi": "Tập hợp lại",
+   "pos": "verb"
+  },
+  {
+   "en": "comedy",
+   "vi": "Kịch vui, hài kịch",
+   "pos": "noun"
+  },
+  {
+   "en": "comfortable",
+   "vi": "Dễ chịu, thoải mái, khoan khoái",
+   "pos": "adjective"
+  },
+  {
+   "en": "comment",
+   "vi": "Lời bình luận",
+   "pos": "noun"
+  },
+  {
+   "en": "communicate",
+   "vi": "Giao tiếp",
+   "pos": "verb"
+  },
+  {
+   "en": "community",
+   "vi": "Cộng đồng",
+   "pos": "noun"
+  },
+  {
+   "en": "compete",
+   "vi": "Đua tranh, ganh đua, cạnh tranh",
+   "pos": "verb"
+  },
+  {
+   "en": "competition",
+   "vi": "Cuộc thi, sự cạnh tranh",
+   "pos": "noun"
+  },
+  {
+   "en": "complain",
+   "vi": "Phàn nàn, kêu ca",
+   "pos": "verb"
+  },
+  {
+   "en": "completely",
+   "vi": "Hoàn toàn, đầy đủ, trọn vẹn",
+   "pos": "adverb"
+  },
+  {
+   "en": "condition",
+   "vi": "Điều kiện",
+   "pos": "noun"
+  },
+  {
+   "en": "conference",
+   "vi": "Hội nghị",
+   "pos": "noun"
+  },
+  {
+   "en": "connect",
+   "vi": "Nối, kết nối",
+   "pos": "verb"
+  },
+  {
+   "en": "connected",
+   "vi": "Kết nối, liên kết",
+   "pos": "adjective"
+  },
+  {
+   "en": "consider",
+   "vi": "Xem như, coi như",
+   "pos": "verb"
+  },
+  {
+   "en": "contain",
+   "vi": "Chứa đựng, bao hàm, gồm có, bao gồm",
+   "pos": "verb"
+  },
+  {
+   "en": "context",
+   "vi": "Văn cảnh, ngữ cảnh, mạch văn",
+   "pos": "noun"
+  },
+  {
+   "en": "continent",
+   "vi": "Lục địa, đại lục, châu lục",
+   "pos": "noun"
+  },
+  {
+   "en": "continue",
+   "vi": "Tiếp tục, làm tiếp",
+   "pos": "verb"
+  },
+  {
+   "en": "control",
+   "vi": "Sự điều khiển, sự lái, sự cầm lái",
+   "pos": "noun"
+  },
+  {
+   "en": "cooker",
+   "vi": "Lò, bếp, nồi nấu",
+   "pos": "noun"
+  },
+  {
+   "en": "copy",
+   "vi": "Bản sao, bản chép lại",
+   "pos": "noun"
+  },
+  {
+   "en": "corner",
+   "vi": "Góc, xó",
+   "pos": "noun"
+  },
+  {
+   "en": "correctly",
+   "vi": "Chính xác, đúng đắn",
+   "pos": "adverb"
+  },
+  {
+   "en": "count",
+   "vi": "Đếm, tính",
+   "pos": "verb"
+  },
+  {
+   "en": "couple",
+   "vi": "Đôi, cặp",
+   "pos": "noun"
+  },
+  {
+   "en": "cover",
+   "vi": "Bịt kín",
+   "pos": "verb"
+  },
+  {
+   "en": "crazy",
+   "vi": "Mất trí, điên dại",
+   "pos": "adjective"
+  },
+  {
+   "en": "creative",
+   "vi": "Sáng tạo",
+   "pos": "adjective"
+  },
+  {
+   "en": "credit",
+   "vi": "Tín dụng, sự cho chịu",
+   "pos": "noun"
+  },
+  {
+   "en": "crime",
+   "vi": "Một hành vi phạm pháp",
+   "pos": "noun"
+  },
+  {
+   "en": "criminal",
+   "vi": "Kẻ tội phạm, tội phạm",
+   "pos": "noun"
+  },
+  {
+   "en": "cross",
+   "vi": "Dấu chữ thập, hình chữ thập",
+   "pos": "noun"
+  },
+  {
+   "en": "crowd",
+   "vi": "Đám đông",
+   "pos": "noun"
+  },
+  {
+   "en": "crowded",
+   "vi": "Đông đúc",
+   "pos": "adjective"
+  },
+  {
+   "en": "cry",
+   "vi": "Khóc, khóc lóc",
+   "pos": "verb"
+  },
+  {
+   "en": "curly",
+   "vi": "Quăn, xoắn",
+   "pos": "adjective"
+  },
+  {
+   "en": "cycle",
+   "vi": "Chu kỳ, chu trình",
+   "pos": "noun"
+  },
+  {
+   "en": "daily",
+   "vi": "Hằng ngày",
+   "pos": "adjective"
+  },
+  {
+   "en": "danger",
+   "vi": "Sự nguy hiểm, mối hiểm nghèo",
+   "pos": "noun"
+  },
+  {
+   "en": "data",
+   "vi": "Dữ liệu",
+   "pos": "noun"
+  },
+  {
+   "en": "dead",
+   "vi": "Chết (người, vật, cây cối)",
+   "pos": "adjective"
+  },
+  {
+   "en": "deal",
+   "vi": "Giao dịch, xử lý",
+   "pos": "verb"
+  },
+  {
+   "en": "death",
+   "vi": "Sự chết, cái chết",
+   "pos": "noun"
+  },
+  {
+   "en": "decision",
+   "vi": "Sự quyết định, quyết nghị",
+   "pos": "noun"
+  },
+  {
+   "en": "deep",
+   "vi": "Sâu",
+   "pos": "adjective"
+  },
+  {
+   "en": "definitely",
+   "vi": "Chắc chắn, dứt khoát",
+   "pos": "adverb"
+  },
+  {
+   "en": "degree",
+   "vi": "Mức độ, trình độ",
+   "pos": "noun"
+  },
+  {
+   "en": "dentist",
+   "vi": "Nha sĩ, thầy thuốc chữa răng",
+   "pos": "noun"
+  },
+  {
+   "en": "department",
+   "vi": "Bộ phận",
+   "pos": "noun"
+  },
+  {
+   "en": "depend",
+   "vi": "Phụ thuộc, tuỳ thuộc, tuỳ thuộc",
+   "pos": "verb"
+  },
+  {
+   "en": "desert",
+   "vi": "Sa mạc",
+   "pos": "noun"
+  },
+  {
+   "en": "destroy",
+   "vi": "Phá, phá hoại, phá huỷ, tàn phá",
+   "pos": "verb"
+  },
+  {
+   "en": "detective",
+   "vi": "Thám tử trinh thám",
+   "pos": "noun"
+  },
+  {
+   "en": "develop",
+   "vi": "Phát triển, gây dựng",
+   "pos": "verb"
+  },
+  {
+   "en": "device",
+   "vi": "Thiết bị, dụng cụ",
+   "pos": "noun"
+  },
+  {
+   "en": "diary",
+   "vi": "Sổ nhật ký",
+   "pos": "noun"
+  },
+  {
+   "en": "differently",
+   "vi": "Khác, khác nhau, khác biệt",
+   "pos": "adverb"
+  },
+  {
+   "en": "digital",
+   "vi": "Con số (từ 0 đến 9), (thuộc) số, dạng số",
+   "pos": "adjective"
+  },
+  {
+   "en": "direct",
+   "vi": "Thẳng, trực tiếp",
+   "pos": "adjective"
+  },
+  {
+   "en": "direction",
+   "vi": "Hướng, phương hướng",
+   "pos": "noun"
+  },
+  {
+   "en": "director",
+   "vi": "Đạo diễn, giám đốc",
+   "pos": "noun"
+  },
+  {
+   "en": "disagree",
+   "vi": "Không đồng ý, bất đồng",
+   "pos": "verb"
+  },
+  {
+   "en": "disappear",
+   "vi": "Biến đi, biến mất",
+   "pos": "verb"
+  },
+  {
+   "en": "disaster",
+   "vi": "Tai hoạ, thảm hoạ, tai ách",
+   "pos": "noun"
+  },
+  {
+   "en": "discover",
+   "vi": "Khám phá ra, tìm ra, phát hiện ra",
+   "pos": "verb"
+  },
+  {
+   "en": "disease",
+   "vi": "Bệnh, bệnh tật",
+   "pos": "noun"
+  },
+  {
+   "en": "distance",
+   "vi": "Khoảng cách, tầm xa",
+   "pos": "noun"
+  },
+  {
+   "en": "divorced",
+   "vi": "Đã ly dị",
+   "pos": "adjective"
+  },
+  {
+   "en": "document",
+   "vi": "Văn kiện, tài liệu, tư liệu",
+   "pos": "noun"
+  },
+  {
+   "en": "double",
+   "vi": "Đôi, hai, kép",
+   "pos": "adjective"
+  },
+  {
+   "en": "download",
+   "vi": "Tải xuống, tải về",
+   "pos": "noun"
+  },
+  {
+   "en": "drama",
+   "vi": "Vở kịch, phim chính kịch",
+   "pos": "noun"
+  },
+  {
+   "en": "drawing",
+   "vi": "Bức vẽ, sự vẽ",
+   "pos": "noun"
+  },
+  {
+   "en": "dream",
+   "vi": "Giấc mơ, giấc mộng",
+   "pos": "noun"
+  },
+  {
+   "en": "drop",
+   "vi": "Làm rơi, thả rơi",
+   "pos": "verb"
+  },
+  {
+   "en": "drug",
+   "vi": "Thuốc, dược phẩm",
+   "pos": "noun"
+  },
+  {
+   "en": "dry",
+   "vi": "Khô, cạn, ráo",
+   "pos": "adjective"
+  },
+  {
+   "en": "earth",
+   "vi": "Đất",
+   "pos": "noun"
+  },
+  {
+   "en": "easily",
+   "vi": "Dễ, dễ dàng",
+   "pos": "adverb"
+  },
+  {
+   "en": "education",
+   "vi": "Sự giáo dục, sự cho ăn học",
+   "pos": "noun"
+  },
+  {
+   "en": "effect",
+   "vi": "Hiệu ứng",
+   "pos": "noun"
+  },
+  {
+   "en": "either",
+   "vi": "Cũng, hoặc là",
+   "pos": "adverb"
+  },
+  {
+   "en": "electric",
+   "vi": "Điện, có điện, phát điện",
+   "pos": "adjective"
+  },
+  {
+   "en": "electrical",
+   "vi": "Điện",
+   "pos": "adjective"
+  },
+  {
+   "en": "electricity",
+   "vi": "Điện, điện năng",
+   "pos": "noun"
+  },
+  {
+   "en": "electronic",
+   "vi": "Điện tử",
+   "pos": "adjective"
+  },
+  {
+   "en": "employee",
+   "vi": "Người làm, người làm công",
+   "pos": "noun"
+  },
+  {
+   "en": "employer",
+   "vi": "Ông chủ, người sử dụng lao động",
+   "pos": "noun"
+  },
+  {
+   "en": "empty",
+   "vi": "Trống, rỗng, trống không, không",
+   "pos": "adjective"
+  },
+  {
+   "en": "ending",
+   "vi": "Sự kết thúc, sự chấm dứt",
+   "pos": "noun"
+  },
+  {
+   "en": "energy",
+   "vi": "Năng lượng",
+   "pos": "noun"
+  },
+  {
+   "en": "engine",
+   "vi": "Động cơ, máy",
+   "pos": "noun"
+  },
+  {
+   "en": "engineer",
+   "vi": "Kỹ sư, công trình sư",
+   "pos": "noun"
+  },
+  {
+   "en": "enormous",
+   "vi": "To lớn, khổng lồ",
+   "pos": "adjective"
+  },
+  {
+   "en": "enter",
+   "vi": "Đi vào",
+   "pos": "verb"
+  },
+  {
+   "en": "environment",
+   "vi": "Môi trường, hoàn cảnh",
+   "pos": "noun"
+  },
+  {
+   "en": "equipment",
+   "vi": "Trang thiết bị, dụng cụ",
+   "pos": "noun"
+  },
+  {
+   "en": "error",
+   "vi": "Lỗi, sai sót",
+   "pos": "noun"
+  },
+  {
+   "en": "especially",
+   "vi": "Đặc biệt là, nhất là",
+   "pos": "adverb"
+  },
+  {
+   "en": "essay",
+   "vi": "Bài luận, tiểu luận",
+   "pos": "noun"
+  },
+  {
+   "en": "everyday",
+   "vi": "Hằng ngày, dùng hàng ngày",
+   "pos": "adjective"
+  },
+  {
+   "en": "everywhere",
+   "vi": "Ở mọi nơi, khắp nơi, khắp chốn",
+   "pos": "adverb"
+  },
+  {
+   "en": "evidence",
+   "vi": "Chứng, chứng cớ, bằng chứng",
+   "pos": "noun"
+  },
+  {
+   "en": "exact",
+   "vi": "Chính xác, đúng, đúng đắn",
+   "pos": "adjective"
+  },
+  {
+   "en": "exactly",
+   "vi": "Chính xác, đúng đắn",
+   "pos": "adverb"
+  },
+  {
+   "en": "excellent",
+   "vi": "Xuất sắc, tuyệt vời",
+   "pos": "adjective"
+  },
+  {
+   "en": "except",
+   "vi": "Trừ, trừ ra, không kể",
+   "pos": "preposition"
+  },
+  {
+   "en": "exist",
+   "vi": "Tồn tại, sống",
+   "pos": "verb"
+  },
+  {
+   "en": "experience",
+   "vi": "Kinh nghiệm",
+   "pos": "noun"
+  },
+  {
+   "en": "experiment",
+   "vi": "Cuộc thí nghiệm",
+   "pos": "noun"
+  },
+  {
+   "en": "expert",
+   "vi": "Của nhà chuyên môn, về mặt chuyên môn",
+   "pos": "adjective"
+  },
+  {
+   "en": "express",
+   "vi": "Diễn đạt, bày tỏ",
+   "pos": "verb"
+  },
+  {
+   "en": "expression",
+   "vi": "Sự diễn đạt, cách nói",
+   "pos": "noun"
+  },
+  {
+   "en": "extreme",
+   "vi": "Cực độ, cùng cực",
+   "pos": "adjective"
+  },
+  {
+   "en": "factor",
+   "vi": "Nhân tố",
+   "pos": "noun"
+  },
+  {
+   "en": "factory",
+   "vi": "Nhà máy, xí nghiệp, xưởng",
+   "pos": "noun"
+  },
+  {
+   "en": "fail",
+   "vi": "Thất bại, trượt, không đậu",
+   "pos": "verb"
+  },
+  {
+   "en": "fair",
+   "vi": "Công bằng",
+   "pos": "adjective"
+  },
+  {
+   "en": "fan",
+   "vi": "Cái quạt",
+   "pos": "noun"
+  },
+  {
+   "en": "farming",
+   "vi": "Nghề nông, nông nghiệp",
+   "pos": "noun"
+  },
+  {
+   "en": "fashion",
+   "vi": "Thời trang, mốt",
+   "pos": "noun"
+  },
+  {
+   "en": "fear",
+   "vi": "Sự sợ, sự sợ hãi",
+   "pos": "noun"
+  },
+  {
+   "en": "feature",
+   "vi": "Đặc điểm, tính năng",
+   "pos": "noun"
+  },
+  {
+   "en": "feed",
+   "vi": "Cho ăn, nuôi",
+   "pos": "verb"
+  },
+  {
+   "en": "female",
+   "vi": "Đàn bà con gái, nữ",
+   "pos": "adjective"
+  },
+  {
+   "en": "fiction",
+   "vi": "Điều hư cấu, điều tưởng tượng",
+   "pos": "noun"
+  },
+  {
+   "en": "field",
+   "vi": "Đồng ruộng, cánh đồng",
+   "pos": "noun"
+  },
+  {
+   "en": "fight",
+   "vi": "Cuộc đánh nhau, trận chiến",
+   "pos": "noun"
+  },
+  {
+   "en": "figure",
+   "vi": "Hình dáng",
+   "pos": "noun"
+  },
+  {
+   "en": "finally",
+   "vi": "Cuối cùng, sau cùng",
+   "pos": "adverb"
+  },
+  {
+   "en": "finger",
+   "vi": "Ngón tay",
+   "pos": "noun"
+  },
+  {
+   "en": "firstly",
+   "vi": "Thứ nhất, đầu tiên là",
+   "pos": "adverb"
+  },
+  {
+   "en": "fishing",
+   "vi": "Ngư nghiệp",
+   "pos": "noun"
+  },
+  {
+   "en": "fit",
+   "vi": "Vừa vặn, thích hợp",
+   "pos": "adjective"
+  },
+  {
+   "en": "fix",
+   "vi": "Sửa chữa, cố định",
+   "pos": "verb"
+  },
+  {
+   "en": "flu",
+   "vi": "Bệnh cúm",
+   "pos": "noun"
+  },
+  {
+   "en": "flying",
+   "vi": "Bay, đang bay",
+   "pos": "adjective"
+  },
+  {
+   "en": "focus",
+   "vi": "Trung tâm, trọng điểm tâm",
+   "pos": "noun"
+  },
+  {
+   "en": "following",
+   "vi": "Tiếp theo, theo sau, sau đây",
+   "pos": "adjective"
+  },
+  {
+   "en": "foreign",
+   "vi": "Nước ngoài, ngoại quốc",
+   "pos": "adjective"
+  },
+  {
+   "en": "forest",
+   "vi": "Rừng",
+   "pos": "noun"
+  },
+  {
+   "en": "fork",
+   "vi": "Cái nĩa, cái xiên (để xiên thức ăn)",
+   "pos": "noun"
+  },
+  {
+   "en": "formal",
+   "vi": "Chính thức, trang trọng",
+   "pos": "adjective"
+  },
+  {
+   "en": "fortunately",
+   "vi": "May mắn, may thay",
+   "pos": "adverb"
+  },
+  {
+   "en": "forward",
+   "vi": "Về phía trước, phía trước",
+   "pos": "adverb"
+  },
+  {
+   "en": "fresh",
+   "vi": "Tươi, mới",
+   "pos": "adjective"
+  },
+  {
+   "en": "frog",
+   "vi": "Con ếch, con nhái, con ngoé",
+   "pos": "noun"
+  },
+  {
+   "en": "furniture",
+   "vi": "Gia cụ",
+   "pos": "noun"
+  },
+  {
+   "en": "further",
+   "vi": "Xa hơn nữa, bên kia",
+   "pos": "adjective"
+  },
+  {
+   "en": "gallery",
+   "vi": "Phòng trưng bày tranh tượng",
+   "pos": "noun"
+  },
+  {
+   "en": "gap",
+   "vi": "Lỗ hổng, kẽ hở",
+   "pos": "noun"
+  },
+  {
+   "en": "gas",
+   "vi": "Khí",
+   "pos": "noun"
+  },
+  {
+   "en": "gate",
+   "vi": "Cổng",
+   "pos": "noun"
+  },
+  {
+   "en": "general",
+   "vi": "Chung, nói chung",
+   "pos": "adjective"
+  },
+  {
+   "en": "gift",
+   "vi": "Món quà, quà tặng",
+   "pos": "noun"
+  },
+  {
+   "en": "goal",
+   "vi": "Đích, mục đích, mục tiêu",
+   "pos": "noun"
+  },
+  {
+   "en": "god",
+   "vi": "Thần",
+   "pos": "noun"
+  },
+  {
+   "en": "gold",
+   "vi": "Bằng vàng",
+   "pos": "adjective"
+  },
+  {
+   "en": "golf",
+   "vi": "Môn đánh gôn",
+   "pos": "noun"
+  },
+  {
+   "en": "government",
+   "vi": "Chính quyền",
+   "pos": "noun"
+  },
+  {
+   "en": "grass",
+   "vi": "Cỏ",
+   "pos": "noun"
+  },
+  {
+   "en": "greet",
+   "vi": "Chào, chào hỏi",
+   "pos": "verb"
+  },
+  {
+   "en": "ground",
+   "vi": "Mặt đất, đất",
+   "pos": "noun"
+  },
+  {
+   "en": "guest",
+   "vi": "Khách",
+   "pos": "noun"
+  },
+  {
+   "en": "guide",
+   "vi": "Người hướng dẫn, chỉ dẫn",
+   "pos": "noun"
+  },
+  {
+   "en": "gun",
+   "vi": "Súng",
+   "pos": "noun"
+  },
+  {
+   "en": "guy",
+   "vi": "Anh chàng, gã",
+   "pos": "noun"
+  },
+  {
+   "en": "habit",
+   "vi": "Thói quen, tập quán",
+   "pos": "noun"
+  },
+  {
+   "en": "hall",
+   "vi": "Ký túc xá",
+   "pos": "noun"
+  },
+  {
+   "en": "happily",
+   "vi": "Sung sướng, hạnh phúc",
+   "pos": "adverb"
+  },
+  {
+   "en": "headache",
+   "vi": "Chứng nhức đầu",
+   "pos": "noun"
+  },
+  {
+   "en": "heart",
+   "vi": "Trái tim",
+   "pos": "noun"
+  },
+  {
+   "en": "heat",
+   "vi": "Hơi nóng, sức nóng, sự nóng",
+   "pos": "noun"
+  },
+  {
+   "en": "heavy",
+   "vi": "Nặng trọng",
+   "pos": "adjective"
+  },
+  {
+   "en": "height",
+   "vi": "Chiều cao, bề cao, độ cao",
+   "pos": "noun"
+  },
+  {
+   "en": "helpful",
+   "vi": "Giúp đỡ, giúp ích, có ích",
+   "pos": "adjective"
+  },
+  {
+   "en": "hero",
+   "vi": "Người anh hùng",
+   "pos": "noun"
+  },
+  {
+   "en": "hide",
+   "vi": "Che khuất",
+   "pos": "verb"
+  },
+  {
+   "en": "hill",
+   "vi": "Đồi",
+   "pos": "noun"
+  },
+  {
+   "en": "hockey",
+   "vi": "Môn bóng gậy cong, khúc côn cầu",
+   "pos": "noun"
+  },
+  {
+   "en": "hold",
+   "vi": "Cầm, nắm, giữ, nắm giữ, giữ vững",
+   "pos": "verb"
+  },
+  {
+   "en": "hole",
+   "vi": "Lỗ, lỗ thủng, lỗ trống, lỗ khoan",
+   "pos": "noun"
+  },
+  {
+   "en": "huge",
+   "vi": "To lớn, đồ sộ, khổng lồ",
+   "pos": "adjective"
+  },
+  {
+   "en": "human",
+   "vi": "Con người, (thuộc) loài người",
+   "pos": "adjective"
+  },
+  {
+   "en": "hurt",
+   "vi": "Đau, tổn thương",
+   "pos": "adjective"
+  },
+  {
+   "en": "ideal",
+   "vi": "Lý tưởng",
+   "pos": "adjective"
+  },
+  {
+   "en": "identify",
+   "vi": "Nhận dạng, xác định",
+   "pos": "verb"
+  },
+  {
+   "en": "ill",
+   "vi": "Đau yếu, ốm",
+   "pos": "adjective"
+  },
+  {
+   "en": "illness",
+   "vi": "Bệnh",
+   "pos": "noun"
+  },
+  {
+   "en": "image",
+   "vi": "Hình ảnh",
+   "pos": "noun"
+  },
+  {
+   "en": "immediately",
+   "vi": "Ngay lập tức, tức thì",
+   "pos": "adverb"
+  },
+  {
+   "en": "impossible",
+   "vi": "Không thể làm được",
+   "pos": "adjective"
+  },
+  {
+   "en": "included",
+   "vi": "Bao gồm cả, kể cả",
+   "pos": "adjective"
+  },
+  {
+   "en": "increase",
+   "vi": "Sự tăng lên, mức tăng",
+   "pos": "noun"
+  },
+  {
+   "en": "incredible",
+   "vi": "Không thể tin được",
+   "pos": "adjective"
+  },
+  {
+   "en": "independent",
+   "vi": "Độc lập",
+   "pos": "adjective"
+  },
+  {
+   "en": "individual",
+   "vi": "Riêng, riêng lẻ, cá nhân",
+   "pos": "adjective"
+  },
+  {
+   "en": "industry",
+   "vi": "Công nghiệp",
+   "pos": "noun"
+  },
+  {
+   "en": "insect",
+   "vi": "Sâu bọ, côn trùng",
+   "pos": "noun"
+  },
+  {
+   "en": "inside",
+   "vi": "Mặt trong, phía trong, phần trong",
+   "pos": "adjective"
+  },
+  {
+   "en": "instruction",
+   "vi": "Chỉ dẫn, hướng dẫn",
+   "pos": "noun"
+  },
+  {
+   "en": "instructor",
+   "vi": "Người dạy, thầy giáo",
+   "pos": "noun"
+  },
+  {
+   "en": "instrument",
+   "vi": "Dụng cụ, nhạc cụ",
+   "pos": "noun"
+  },
+  {
+   "en": "intelligent",
+   "vi": "Thông minh, sáng dạ",
+   "pos": "adjective"
+  },
+  {
+   "en": "international",
+   "vi": "Quốc tế",
+   "pos": "adjective"
+  },
+  {
+   "en": "introduction",
+   "vi": "Sự giới thiệu, lời giới thiệu",
+   "pos": "noun"
+  },
+  {
+   "en": "invent",
+   "vi": "Phát minh, sáng chế",
+   "pos": "verb"
+  },
+  {
+   "en": "invention",
+   "vi": "Sự phát minh, sáng chế",
+   "pos": "noun"
+  },
+  {
+   "en": "invite",
+   "vi": "Mời",
+   "pos": "verb"
+  },
+  {
+   "en": "involve",
+   "vi": "Liên quan, bao gồm",
+   "pos": "verb"
+  },
+  {
+   "en": "item",
+   "vi": "Vật phẩm",
+   "pos": "noun"
+  },
+  {
+   "en": "itself",
+   "vi": "Tự bản thân nó",
+   "pos": "pronoun"
+  },
+  {
+   "en": "jam",
+   "vi": "Mứt",
+   "pos": "noun"
+  },
+  {
+   "en": "jazz",
+   "vi": "Nhạc jazz",
+   "pos": "noun"
+  },
+  {
+   "en": "joke",
+   "vi": "Lời nói đùa, câu nói đùa",
+   "pos": "noun"
+  },
+  {
+   "en": "journalist",
+   "vi": "Nhà báo",
+   "pos": "noun"
+  },
+  {
+   "en": "jump",
+   "vi": "Sự nhảy, bước nhảy",
+   "pos": "noun"
+  },
+  {
+   "en": "kid",
+   "vi": "Đứa trẻ, nhóc",
+   "pos": "noun"
+  },
+  {
+   "en": "kill",
+   "vi": "Giết, giết chết",
+   "pos": "verb"
+  },
+  {
+   "en": "king",
+   "vi": "Vua, quốc vương",
+   "pos": "noun"
+  },
+  {
+   "en": "knee",
+   "vi": "Đầu gối",
+   "pos": "noun"
+  },
+  {
+   "en": "knock",
+   "vi": "Gõ, đập",
+   "pos": "verb"
+  },
+  {
+   "en": "knowledge",
+   "vi": "Sự hiểu biết, tri thức, kiến thức",
+   "pos": "noun"
+  },
+  {
+   "en": "lab",
+   "vi": "Phòng thí nghiệm, phòng pha chế",
+   "pos": "noun"
+  },
+  {
+   "en": "lady",
+   "vi": "Quý bà, phụ nữ (lịch sự)",
+   "pos": "noun"
+  },
+  {
+   "en": "lake",
+   "vi": "Hồ",
+   "pos": "noun"
+  },
+  {
+   "en": "lamp",
+   "vi": "Bóng",
+   "pos": "noun"
+  },
+  {
+   "en": "laptop",
+   "vi": "Máy tính laptop, máy tính xách tay",
+   "pos": "noun"
+  },
+  {
+   "en": "laughter",
+   "vi": "Sự cười, tiếng cười",
+   "pos": "noun"
+  },
+  {
+   "en": "law",
+   "vi": "Pháp luật, luật",
+   "pos": "noun"
+  },
+  {
+   "en": "lawyer",
+   "vi": "Luật sư",
+   "pos": "noun"
+  },
+  {
+   "en": "lazy",
+   "vi": "Lười biếng, biếng nhác",
+   "pos": "adjective"
+  },
+  {
+   "en": "lead",
+   "vi": "Dẫn đầu, chỉ huy",
+   "pos": "verb"
+  },
+  {
+   "en": "leader",
+   "vi": "Người lãnh đạo, thủ lĩnh",
+   "pos": "noun"
+  },
+  {
+   "en": "learning",
+   "vi": "Sự học",
+   "pos": "noun"
+  },
+  {
+   "en": "least",
+   "vi": "Tối thiểu, ít nhất",
+   "pos": "adverb"
+  },
+  {
+   "en": "lecture",
+   "vi": "Bài giảng, buổi thuyết trình",
+   "pos": "noun"
+  },
+  {
+   "en": "lemon",
+   "vi": "Quả chanh, chanh vàng",
+   "pos": "noun"
+  },
+  {
+   "en": "lend",
+   "vi": "Cho vay, cho mượn",
+   "pos": "verb"
+  },
+  {
+   "en": "level",
+   "vi": "Trình độ, vị trí, cấp, mức ngang nhau",
+   "pos": "noun"
+  },
+  {
+   "en": "lift",
+   "vi": "Thang máy",
+   "pos": "noun"
+  },
+  {
+   "en": "likely",
+   "vi": "Có thể",
+   "pos": "adjective"
+  },
+  {
+   "en": "listener",
+   "vi": "Người nghe, thính giả",
+   "pos": "noun"
+  },
+  {
+   "en": "lock",
+   "vi": "Khóa, ổ khóa",
+   "pos": "noun"
+  },
+  {
+   "en": "lost",
+   "vi": "Thất lạc",
+   "pos": "adjective"
+  },
+  {
+   "en": "loud",
+   "vi": "To, ầm ĩ, inh ỏi (tiếng)",
+   "pos": "adjective"
+  },
+  {
+   "en": "loudly",
+   "vi": "Ầm ĩ, inh ỏi",
+   "pos": "adverb"
+  },
+  {
+   "en": "lovely",
+   "vi": "Đẹp đẽ, xinh, đáng yêu, dễ thương",
+   "pos": "adjective"
+  },
+  {
+   "en": "low",
+   "vi": "Thấp, bé, lùn",
+   "pos": "adjective"
+  },
+  {
+   "en": "luck",
+   "vi": "Sự may mắn, vận may",
+   "pos": "noun"
+  },
+  {
+   "en": "lucky",
+   "vi": "Đỏ, gặp may, may mắn, gặp vận may",
+   "pos": "adjective"
+  },
+  {
+   "en": "mail",
+   "vi": "Thư từ, bưu kiện, bưu phẩm",
+   "pos": "noun"
+  },
+  {
+   "en": "major",
+   "vi": "Lớn, trọng đại, chủ yếu",
+   "pos": "adjective"
+  },
+  {
+   "en": "male",
+   "vi": "Trai, đực, trống",
+   "pos": "adjective"
+  },
+  {
+   "en": "manage",
+   "vi": "Quản lý, trông nom",
+   "pos": "verb"
+  },
+  {
+   "en": "manner",
+   "vi": "Dáng, vẻ, bộ dạng, thái độ, cử chỉ",
+   "pos": "noun"
+  },
+  {
+   "en": "mark",
+   "vi": "Điểm, điểm số",
+   "pos": "noun"
+  },
+  {
+   "en": "marry",
+   "vi": "Kết hôn, lấy vợ, lấy chồng",
+   "pos": "verb"
+  },
+  {
+   "en": "material",
+   "vi": "Chất, nguyên liệu, vật liệu, tài liệu",
+   "pos": "noun"
+  },
+  {
+   "en": "mathematics",
+   "vi": "Môn toán, toán học",
+   "pos": "noun"
+  },
+  {
+   "en": "maths",
+   "vi": "Môn toán, toán học",
+   "pos": "noun"
+  },
+  {
+   "en": "matter",
+   "vi": "Vấn đề, chuyện",
+   "pos": "noun"
+  },
+  {
+   "en": "media",
+   "vi": "Phương tiện truyền thông",
+   "pos": "noun"
+  },
+  {
+   "en": "medical",
+   "vi": "Thầy thuốc",
+   "pos": "adjective"
+  },
+  {
+   "en": "medicine",
+   "vi": "Thuốc, thuốc men",
+   "pos": "noun"
+  },
+  {
+   "en": "memory",
+   "vi": "Sự nhớ, trí nhớ, ký ức",
+   "pos": "noun"
+  },
+  {
+   "en": "mention",
+   "vi": "Kể ra, nói đến, đề cập",
+   "pos": "verb"
+  },
+  {
+   "en": "metal",
+   "vi": "Kim loại",
+   "pos": "noun"
+  },
+  {
+   "en": "method",
+   "vi": "Phương pháp, cách thức",
+   "pos": "noun"
+  },
+  {
+   "en": "middle",
+   "vi": "Ở giữa, trung",
+   "pos": "adjective"
+  },
+  {
+   "en": "mind",
+   "vi": "Tâm, tâm trí, tinh thần",
+   "pos": "noun"
+  },
+  {
+   "en": "mirror",
+   "vi": "Gương",
+   "pos": "noun"
+  },
+  {
+   "en": "mobile",
+   "vi": "Chuyển động, di động, lưu động",
+   "pos": "adjective"
+  },
+  {
+   "en": "monkey",
+   "vi": "Con khỉ",
+   "pos": "noun"
+  },
+  {
+   "en": "moon",
+   "vi": "Mặt trăng",
+   "pos": "noun"
+  },
+  {
+   "en": "movement",
+   "vi": "Động tác, cử động",
+   "pos": "noun"
+  },
+  {
+   "en": "musician",
+   "vi": "Nhạc sĩ",
+   "pos": "noun"
+  },
+  {
+   "en": "myself",
+   "vi": "Bản thân",
+   "pos": "pronoun"
+  },
+  {
+   "en": "narrow",
+   "vi": "Hẹp, chật hẹp, eo hẹp",
+   "pos": "adjective"
+  },
+  {
+   "en": "national",
+   "vi": "Quốc gia",
+   "pos": "adjective"
+  },
+  {
+   "en": "nature",
+   "vi": "Tự nhiên, thiên nhiên, tạo hóa",
+   "pos": "noun"
+  },
+  {
+   "en": "nearly",
+   "vi": "Gần, sắp, suýt",
+   "pos": "adverb"
+  },
+  {
+   "en": "necessary",
+   "vi": "Cần, cần thiết, thiết yếu",
+   "pos": "adjective"
+  },
+  {
+   "en": "neither",
+   "vi": "Không, không này mà cũng không kia",
+   "pos": "determiner"
+  },
+  {
+   "en": "nervous",
+   "vi": "Lo lắng, hồi hộp",
+   "pos": "adjective"
+  },
+  {
+   "en": "network",
+   "vi": "Mạng, lưới",
+   "pos": "noun"
+  },
+  {
+   "en": "noise",
+   "vi": "Tiếng, tiếng ồn, tiếng om sòm",
+   "pos": "noun"
+  },
+  {
+   "en": "noisy",
+   "vi": "Ầm ĩ",
+   "pos": "adjective"
+  },
+  {
+   "en": "normal",
+   "vi": "Thường, thông thường, bình thường",
+   "pos": "adjective"
+  },
+  {
+   "en": "normally",
+   "vi": "Thường thì, bình thường",
+   "pos": "adverb"
+  },
+  {
+   "en": "notice",
+   "vi": "Thông báo, giấy báo",
+   "pos": "noun"
+  },
+  {
+   "en": "novel",
+   "vi": "Tiểu thuyết, truyện",
+   "pos": "noun"
+  },
+  {
+   "en": "nowhere",
+   "vi": "Không nơi nào, không ở đâu",
+   "pos": "adverb"
+  },
+  {
+   "en": "nut",
+   "vi": "Quả hạch, hạt",
+   "pos": "noun"
+  },
+  {
+   "en": "ocean",
+   "vi": "Đại dương, biển",
+   "pos": "noun"
+  },
+  {
+   "en": "offer",
+   "vi": "Cống",
+   "pos": "noun"
+  },
+  {
+   "en": "officer",
+   "vi": "Sĩ quan",
+   "pos": "noun"
+  },
+  {
+   "en": "oil",
+   "vi": "Dầu",
+   "pos": "noun"
+  },
+  {
+   "en": "onto",
+   "vi": "Về phía trên, lên trên",
+   "pos": "preposition"
+  },
+  {
+   "en": "opportunity",
+   "vi": "Cơ hội, thời cơ",
+   "pos": "noun"
+  },
+  {
+   "en": "option",
+   "vi": "Sự chọn lựa, quyền lựa chọn",
+   "pos": "noun"
+  },
+  {
+   "en": "ordinary",
+   "vi": "Thường, thông thường, bình thường",
+   "pos": "adjective"
+  },
+  {
+   "en": "organization",
+   "vi": "Sự tổ chức, sự cấu tạo",
+   "pos": "noun"
+  },
+  {
+   "en": "organize",
+   "vi": "Sắp xếp",
+   "pos": "verb"
+  },
+  {
+   "en": "original",
+   "vi": "Nguyên bản chính",
+   "pos": "adjective"
+  },
+  {
+   "en": "owner",
+   "vi": "Người chủ, chủ nhân",
+   "pos": "noun"
+  },
+  {
+   "en": "pack",
+   "vi": "Sắp xếp hành lý",
+   "pos": "verb"
+  },
+  {
+   "en": "pain",
+   "vi": "Cơn đau, sự đau đớn",
+   "pos": "noun"
+  },
+  {
+   "en": "painter",
+   "vi": "Thợ sơn, hoạ sĩ",
+   "pos": "noun"
+  },
+  {
+   "en": "palace",
+   "vi": "Cung điện, lâu đài",
+   "pos": "noun"
+  },
+  {
+   "en": "pants",
+   "vi": "Quần, quần dài",
+   "pos": "noun"
+  },
+  {
+   "en": "parking",
+   "vi": "Sự đỗ xe",
+   "pos": "noun"
+  },
+  {
+   "en": "particular",
+   "vi": "Đặc biệt, đặc thù, cá biệt, riêng biệt",
+   "pos": "adjective"
+  },
+  {
+   "en": "pass",
+   "vi": "Đi qua, vượt qua",
+   "pos": "verb"
+  },
+  {
+   "en": "patient",
+   "vi": "Người bệnh",
+   "pos": "noun"
+  },
+  {
+   "en": "pattern",
+   "vi": "Hoa văn, kiểu mẫu",
+   "pos": "noun"
+  },
+  {
+   "en": "peace",
+   "vi": "Hoà bình, thái bình, sự hoà thuận",
+   "pos": "noun"
+  },
+  {
+   "en": "penny",
+   "vi": "Đồng xu (của Anh)",
+   "pos": "noun"
+  },
+  {
+   "en": "perform",
+   "vi": "Biểu diễn, thực hiện",
+   "pos": "verb"
+  },
+  {
+   "en": "perhaps",
+   "vi": "Dường như",
+   "pos": "adverb"
+  },
+  {
+   "en": "permission",
+   "vi": "Sự cho phép, sự chấp nhận",
+   "pos": "noun"
+  },
+  {
+   "en": "personality",
+   "vi": "Nhân cách, tính cách",
+   "pos": "noun"
+  },
+  {
+   "en": "pet",
+   "vi": "Con vật nuôi, thú cưng",
+   "pos": "noun"
+  },
+  {
+   "en": "petrol",
+   "vi": "Dầu xăng",
+   "pos": "noun"
+  },
+  {
+   "en": "physical",
+   "vi": "Thuộc thể chất, vật lý",
+   "pos": "adjective"
+  },
+  {
+   "en": "physics",
+   "vi": "Vật lý học",
+   "pos": "noun"
+  },
+  {
+   "en": "pick",
+   "vi": "Chọn lựa kỹ lưỡng",
+   "pos": "verb"
+  },
+  {
+   "en": "pilot",
+   "vi": "Phi công",
+   "pos": "noun"
+  },
+  {
+   "en": "planet",
+   "vi": "Hành tinh",
+   "pos": "noun"
+  },
+  {
+   "en": "plastic",
+   "vi": "Nhựa, bằng nhựa",
+   "pos": "adjective"
+  },
+  {
+   "en": "plate",
+   "vi": "Cái đĩa, chiếc đĩa",
+   "pos": "noun"
+  },
+  {
+   "en": "platform",
+   "vi": "Sân ga, bục, nền",
+   "pos": "noun"
+  },
+  {
+   "en": "pleased",
+   "vi": "Sẵn lòng, vui mừng",
+   "pos": "adjective"
+  },
+  {
+   "en": "pocket",
+   "vi": "Túi áo, túi quần",
+   "pos": "noun"
+  },
+  {
+   "en": "population",
+   "vi": "Số dân, dân số",
+   "pos": "noun"
+  },
+  {
+   "en": "position",
+   "vi": "Vị trí",
+   "pos": "noun"
+  },
+  {
+   "en": "possession",
+   "vi": "Quyền sở hữu, sự chiếm hữu",
+   "pos": "noun"
+  },
+  {
+   "en": "poster",
+   "vi": "Áp phích, quảng cáo",
+   "pos": "noun"
+  },
+  {
+   "en": "power",
+   "vi": "Năng lượng, quyền lực",
+   "pos": "noun"
+  },
+  {
+   "en": "predict",
+   "vi": "Nói trước, đoán trước, dự đoán, tiên tri",
+   "pos": "verb"
+  },
+  {
+   "en": "president",
+   "vi": "Tổng thống",
+   "pos": "noun"
+  },
+  {
+   "en": "prevent",
+   "vi": "Ngăn ngừa, ngăn trở, ngăn ngừa",
+   "pos": "verb"
+  },
+  {
+   "en": "printer",
+   "vi": "Máy in",
+   "pos": "noun"
+  },
+  {
+   "en": "prison",
+   "vi": "Nhà tù, nhà lao, nhà giam",
+   "pos": "noun"
+  },
+  {
+   "en": "prize",
+   "vi": "Giải thưởng, phần thưởng",
+   "pos": "noun"
+  },
+  {
+   "en": "process",
+   "vi": "Quá trình, sự tiến triển",
+   "pos": "noun"
+  },
+  {
+   "en": "produce",
+   "vi": "Sản xuất, tạo ra",
+   "pos": "verb"
+  },
+  {
+   "en": "professional",
+   "vi": "Chuyên nghiệp",
+   "pos": "adjective"
+  },
+  {
+   "en": "professor",
+   "vi": "Giáo sư",
+   "pos": "noun"
+  },
+  {
+   "en": "profile",
+   "vi": "Hồ sơ",
+   "pos": "noun"
+  },
+  {
+   "en": "program",
+   "vi": "Chương trình",
+   "pos": "noun"
+  },
+  {
+   "en": "progress",
+   "vi": "Tiến bộ, sự tiến triển",
+   "pos": "noun"
+  },
+  {
+   "en": "promise",
+   "vi": "Lời hứa, điều hứa, điều hẹn ước",
+   "pos": "noun"
+  },
+  {
+   "en": "pronounce",
+   "vi": "Phát âm",
+   "pos": "verb"
+  },
+  {
+   "en": "protect",
+   "vi": "Bảo vệ, bảo hộ, che chở",
+   "pos": "verb"
+  },
+  {
+   "en": "provide",
+   "vi": "Cung cấp, kiếm cho",
+   "pos": "verb"
+  },
+  {
+   "en": "pub",
+   "vi": "Quán rượu, tiệm rượu",
+   "pos": "noun"
+  },
+  {
+   "en": "public",
+   "vi": "Chung, công, công cộng",
+   "pos": "adjective"
+  },
+  {
+   "en": "pull",
+   "vi": "Lôi, kéo, giật",
+   "pos": "verb"
+  },
+  {
+   "en": "purpose",
+   "vi": "Mục đích",
+   "pos": "noun"
+  },
+  {
+   "en": "push",
+   "vi": "Xô, đẩy",
+   "pos": "verb"
+  },
+  {
+   "en": "quality",
+   "vi": "Chất, chất lượng, phẩm chất",
+   "pos": "noun"
+  },
+  {
+   "en": "quantity",
+   "vi": "Lượng, số lượng, đại lượng",
+   "pos": "noun"
+  },
+  {
+   "en": "queen",
+   "vi": "Nữ hoàng, hoàng hậu",
+   "pos": "noun"
+  },
+  {
+   "en": "quietly",
+   "vi": "Yên lặng, yên tĩnh, êm ả",
+   "pos": "adverb"
+  },
+  {
+   "en": "race",
+   "vi": "Cuộc đua, chủng tộc",
+   "pos": "noun"
+  },
+  {
+   "en": "railway",
+   "vi": "Đường sắt",
+   "pos": "noun"
+  },
+  {
+   "en": "raise",
+   "vi": "Nâng lên, đưa lên",
+   "pos": "verb"
+  },
+  {
+   "en": "rate",
+   "vi": "Tỷ lệ",
+   "pos": "noun"
+  },
+  {
+   "en": "rather",
+   "vi": "Khá là, hơn là",
+   "pos": "adverb"
+  },
+  {
+   "en": "reach",
+   "vi": "Với tới, đạt tới",
+   "pos": "verb"
+  },
+  {
+   "en": "react",
+   "vi": "Chống lại, đối phó lại",
+   "pos": "verb"
+  },
+  {
+   "en": "realize",
+   "vi": "Thấy rõ, hiểu rõ, nhận thức rõ",
+   "pos": "verb"
+  },
+  {
+   "en": "receive",
+   "vi": "Nhận, lĩnh, thu",
+   "pos": "verb"
+  },
+  {
+   "en": "recent",
+   "vi": "Mới, tân thời",
+   "pos": "adjective"
+  },
+  {
+   "en": "recently",
+   "vi": "Gần đây, mới đây",
+   "pos": "adverb"
+  },
+  {
+   "en": "reception",
+   "vi": "Sự tiếp đãi, quầy lễ tân",
+   "pos": "noun"
+  },
+  {
+   "en": "recipe",
+   "vi": "Công thức (bánh, món ăn, thuốc pha chế)",
+   "pos": "noun"
+  },
+  {
+   "en": "recognize",
+   "vi": "Công nhận, thừa nhận, chấp nhận",
+   "pos": "verb"
+  },
+  {
+   "en": "recommend",
+   "vi": "Khuyên, dặn bảo",
+   "pos": "verb"
+  },
+  {
+   "en": "record",
+   "vi": "Bản ghi",
+   "pos": "noun"
+  },
+  {
+   "en": "recording",
+   "vi": "Sự ghi âm, bản ghi âm",
+   "pos": "noun"
+  },
+  {
+   "en": "reduce",
+   "vi": "Giảm, giảm bớt, hạ",
+   "pos": "verb"
+  },
+  {
+   "en": "refer",
+   "vi": "Xem, tham khảo",
+   "pos": "verb"
+  },
+  {
+   "en": "refuse",
+   "vi": "Từ chối, khước từ, cự tuyệt",
+   "pos": "verb"
+  },
+  {
+   "en": "region",
+   "vi": "Địa phương",
+   "pos": "noun"
+  },
+  {
+   "en": "regular",
+   "vi": "Đều đều, không thay đổi, thường lệ",
+   "pos": "adjective"
+  },
+  {
+   "en": "relationship",
+   "vi": "Mối quan hệ, mối liên hệ",
+   "pos": "noun"
+  },
+  {
+   "en": "remove",
+   "vi": "Bỏ đi, gỡ ra, dời đi",
+   "pos": "verb"
+  },
+  {
+   "en": "repair",
+   "vi": "Sửa chữa, sửa lại",
+   "pos": "verb"
+  },
+  {
+   "en": "replace",
+   "vi": "Thay thế",
+   "pos": "verb"
+  },
+  {
+   "en": "reply",
+   "vi": "Câu trả lời, lời đáp",
+   "pos": "noun"
+  },
+  {
+   "en": "reporter",
+   "vi": "Phóng viên nhà báo, ký giả",
+   "pos": "noun"
+  },
+  {
+   "en": "request",
+   "vi": "Yêu cầu, đề nghị",
+   "pos": "noun"
+  },
+  {
+   "en": "research",
+   "vi": "Sự nghiên cứu",
+   "pos": "noun"
+  },
+  {
+   "en": "researcher",
+   "vi": "Nhà nghiên cứu",
+   "pos": "noun"
+  },
+  {
+   "en": "respond",
+   "vi": "Trả lời, đáp lại",
+   "pos": "verb"
+  },
+  {
+   "en": "response",
+   "vi": "Sự trả lời",
+   "pos": "noun"
+  },
+  {
+   "en": "rest",
+   "vi": "Sự nghỉ ngơi, lúc nghỉ ngơi, giấc ngủ",
+   "pos": "noun"
+  },
+  {
+   "en": "review",
+   "vi": "Rà soát",
+   "pos": "noun"
+  },
+  {
+   "en": "ring",
+   "vi": "Cái nhẫn",
+   "pos": "noun"
+  },
+  {
+   "en": "rise",
+   "vi": "Dâng lên, tăng lên",
+   "pos": "verb"
+  },
+  {
+   "en": "rock",
+   "vi": "Đá",
+   "pos": "noun"
+  },
+  {
+   "en": "role",
+   "vi": "Vai, vai trò",
+   "pos": "noun"
+  },
+  {
+   "en": "roof",
+   "vi": "Mái nhà, nóc",
+   "pos": "noun"
+  },
+  {
+   "en": "round",
+   "vi": "Tròn",
+   "pos": "adjective"
+  },
+  {
+   "en": "route",
+   "vi": "Tuyến đường, đường đi",
+   "pos": "noun"
+  },
+  {
+   "en": "rubbish",
+   "vi": "Vật bỏ đi, rác rưởi",
+   "pos": "noun"
+  },
+  {
+   "en": "rude",
+   "vi": "Khiếm nhã, bất lịch sự, vô lễ, láo xược",
+   "pos": "adjective"
+  },
+  {
+   "en": "runner",
+   "vi": "Người chạy, vận động viên",
+   "pos": "noun"
+  },
+  {
+   "en": "running",
+   "vi": "Sự chạy, việc chạy bộ",
+   "pos": "noun"
+  },
+  {
+   "en": "sadly",
+   "vi": "Buồn bã, buồn rầu, âu sầu",
+   "pos": "adverb"
+  },
+  {
+   "en": "safe",
+   "vi": "An toàn, chắc chắn",
+   "pos": "adjective"
+  },
+  {
+   "en": "sailing",
+   "vi": "Sự đi thuyền",
+   "pos": "noun"
+  },
+  {
+   "en": "salary",
+   "vi": "Tiền lương",
+   "pos": "noun"
+  },
+  {
+   "en": "sale",
+   "vi": "Sự bán",
+   "pos": "noun"
+  },
+  {
+   "en": "sauce",
+   "vi": "Nước xốt",
+   "pos": "noun"
+  },
+  {
+   "en": "save",
+   "vi": "Tằn tiện, tiết kiệm",
+   "pos": "verb"
+  },
+  {
+   "en": "scared",
+   "vi": "Bị hoảng sợ",
+   "pos": "adjective"
+  },
+  {
+   "en": "scene",
+   "vi": "Cảnh, quang cảnh",
+   "pos": "noun"
+  },
+  {
+   "en": "schedule",
+   "vi": "Lịch trình",
+   "pos": "noun"
+  },
+  {
+   "en": "score",
+   "vi": "Số điểm, số bàn thắng",
+   "pos": "noun"
+  },
+  {
+   "en": "screen",
+   "vi": "Màn hình, màn ảnh",
+   "pos": "noun"
+  },
+  {
+   "en": "search",
+   "vi": "Sự tìm kiếm",
+   "pos": "noun"
+  },
+  {
+   "en": "season",
+   "vi": "Mùa, mùa giải",
+   "pos": "noun"
+  },
+  {
+   "en": "seat",
+   "vi": "Ghế, vé chỗ ngồi, chỗ ngồi",
+   "pos": "noun"
+  },
+  {
+   "en": "secondly",
+   "vi": "Hai là",
+   "pos": "adverb"
+  },
+  {
+   "en": "secret",
+   "vi": "Kín đáo, thầm kín, bí mật, riêng tư",
+   "pos": "adjective"
+  },
+  {
+   "en": "secretary",
+   "vi": "Thư ký, bí thư",
+   "pos": "noun"
+  },
+  {
+   "en": "sense",
+   "vi": "Giác quan",
+   "pos": "noun"
+  },
+  {
+   "en": "separate",
+   "vi": "Riêng rẽ, rời, không dính với nhau",
+   "pos": "adjective"
+  },
+  {
+   "en": "series",
+   "vi": "Loạt, dãy, chuỗi, đợt",
+   "pos": "noun"
+  },
+  {
+   "en": "serious",
+   "vi": "Đứng đắn, nghiêm trang, nghiêm nghị",
+   "pos": "adjective"
+  },
+  {
+   "en": "serve",
+   "vi": "Phục vụ, phụng sự",
+   "pos": "verb"
+  },
+  {
+   "en": "service",
+   "vi": "Sự phục vụ, sự hầu hạ",
+   "pos": "noun"
+  },
+  {
+   "en": "shape",
+   "vi": "Hình, hình dạng, hình thù",
+   "pos": "noun"
+  },
+  {
+   "en": "sheet",
+   "vi": "Tờ giấy, khăn trải giường",
+   "pos": "noun"
+  },
+  {
+   "en": "ship",
+   "vi": "Tàu, tàu biển",
+   "pos": "noun"
+  },
+  {
+   "en": "shoulder",
+   "vi": "Vai, bờ vai",
+   "pos": "noun"
+  },
+  {
+   "en": "shout",
+   "vi": "Tiếng kêu, sự la hét, sự hò hét",
+   "pos": "noun"
+  },
+  {
+   "en": "side",
+   "vi": "Mặt, bên",
+   "pos": "noun"
+  },
+  {
+   "en": "sign",
+   "vi": "Dấu, dấu hiệu, ký hiệu, mật hiệu",
+   "pos": "noun"
+  },
+  {
+   "en": "silver",
+   "vi": "Bằng bạc",
+   "pos": "adjective"
+  },
+  {
+   "en": "simple",
+   "vi": "Đơn, đơn giản",
+   "pos": "adjective"
+  },
+  {
+   "en": "since",
+   "vi": "Từ khi",
+   "pos": "conjunction"
+  },
+  {
+   "en": "singing",
+   "vi": "Sự ca hát, tiếng hát",
+   "pos": "noun"
+  },
+  {
+   "en": "single",
+   "vi": "Đơn lẻ",
+   "pos": "adjective"
+  },
+  {
+   "en": "site",
+   "vi": "Nơi, chỗ, vị trí",
+   "pos": "noun"
+  },
+  {
+   "en": "size",
+   "vi": "Kích thước, độ lớn",
+   "pos": "noun"
+  },
+  {
+   "en": "skin",
+   "vi": "Da, bì",
+   "pos": "noun"
+  },
+  {
+   "en": "sky",
+   "vi": "Trời, bầu trời",
+   "pos": "noun"
+  },
+  {
+   "en": "slowly",
+   "vi": "Từ từ",
+   "pos": "adverb"
+  },
+  {
+   "en": "smartphone",
+   "vi": "Điện thoại thông minh",
+   "pos": "noun"
+  },
+  {
+   "en": "smell",
+   "vi": "Mùi, hương",
+   "pos": "noun"
+  },
+  {
+   "en": "smile",
+   "vi": "Nụ cười, vẻ mặt tươi cười",
+   "pos": "noun"
+  },
+  {
+   "en": "smoke",
+   "vi": "Khói",
+   "pos": "noun"
+  },
+  {
+   "en": "smoking",
+   "vi": "Sự hút thuốc, hành động hút thuốc",
+   "pos": "noun"
+  },
+  {
+   "en": "soap",
+   "vi": "Xà phòng",
+   "pos": "noun"
+  },
+  {
+   "en": "soccer",
+   "vi": "Môn bóng đá",
+   "pos": "noun"
+  },
+  {
+   "en": "social",
+   "vi": "Thuộc về xã hội",
+   "pos": "adjective"
+  },
+  {
+   "en": "society",
+   "vi": "Xã hội",
+   "pos": "noun"
+  },
+  {
+   "en": "sock",
+   "vi": "Chiếc tất, vớ",
+   "pos": "noun"
+  },
+  {
+   "en": "soft",
+   "vi": "Mềm, dịu",
+   "pos": "adjective"
+  },
+  {
+   "en": "soldier",
+   "vi": "Lính, quân lính, binh sĩ, quân nhân",
+   "pos": "noun"
+  },
+  {
+   "en": "solution",
+   "vi": "Giải pháp, cách giải quyết",
+   "pos": "noun"
+  },
+  {
+   "en": "somewhere",
+   "vi": "Ở một nơi nào đó",
+   "pos": "adverb"
+  },
+  {
+   "en": "sort",
+   "vi": "Loại, thứ, kiểu",
+   "pos": "noun"
+  },
+  {
+   "en": "source",
+   "vi": "Nguồn, nguồn gốc",
+   "pos": "noun"
+  },
+  {
+   "en": "speaker",
+   "vi": "Người nói, người diễn thuyết",
+   "pos": "noun"
+  },
+  {
+   "en": "specific",
+   "vi": "Cụ thể, riêng biệt",
+   "pos": "adjective"
+  },
+  {
+   "en": "speech",
+   "vi": "Lời nói, lời",
+   "pos": "noun"
+  },
+  {
+   "en": "speed",
+   "vi": "Sự mau lẹ, tốc độ, tốc lực",
+   "pos": "noun"
+  },
+  {
+   "en": "spider",
+   "vi": "Con nhện",
+   "pos": "noun"
+  },
+  {
+   "en": "spoon",
+   "vi": "Cái thìa",
+   "pos": "noun"
+  },
+  {
+   "en": "square",
+   "vi": "Vuông",
+   "pos": "adjective"
+  },
+  {
+   "en": "stage",
+   "vi": "Sân khấu, nghề kịch, kịch",
+   "pos": "noun"
+  },
+  {
+   "en": "stair",
+   "vi": "Bậc thang",
+   "pos": "noun"
+  },
+  {
+   "en": "stamp",
+   "vi": "Con tem, tem thư",
+   "pos": "noun"
+  },
+  {
+   "en": "state",
+   "vi": "Quốc gia",
+   "pos": "noun"
+  },
+  {
+   "en": "steal",
+   "vi": "Ăn trộm, cắp",
+   "pos": "verb"
+  },
+  {
+   "en": "step",
+   "vi": "Bước, bước đi, bước khiêu vũ",
+   "pos": "noun"
+  },
+  {
+   "en": "stomach",
+   "vi": "Bao tử",
+   "pos": "noun"
+  },
+  {
+   "en": "stone",
+   "vi": "Đá",
+   "pos": "noun"
+  },
+  {
+   "en": "store",
+   "vi": "Cửa hàng bách hoá",
+   "pos": "noun"
+  },
+  {
+   "en": "storm",
+   "vi": "Dông tố, cơn bão",
+   "pos": "noun"
+  },
+  {
+   "en": "straight",
+   "vi": "Thẳng, không rẽ",
+   "pos": "adjective"
+  },
+  {
+   "en": "strange",
+   "vi": "Lạ, xa lạ, không quen biết",
+   "pos": "adjective"
+  },
+  {
+   "en": "strategy",
+   "vi": "Chiến lược, kế sách",
+   "pos": "noun"
+  },
+  {
+   "en": "stress",
+   "vi": "Căng thẳng, áp lực",
+   "pos": "noun"
+  },
+  {
+   "en": "structure",
+   "vi": "Kết cấu, cấu trúc",
+   "pos": "noun"
+  },
+  {
+   "en": "stupid",
+   "vi": "Ngu dại, ngu đần, đần độn, ngớ ngẩn",
+   "pos": "adjective"
+  },
+  {
+   "en": "succeed",
+   "vi": "Thành công",
+   "pos": "verb"
+  },
+  {
+   "en": "suddenly",
+   "vi": "Thình lình, đột nhiên, đột ngột, bỗng",
+   "pos": "adverb"
+  },
+  {
+   "en": "suggest",
+   "vi": "Đề nghị",
+   "pos": "verb"
+  },
+  {
+   "en": "suggestion",
+   "vi": "Sự gợi ý",
+   "pos": "noun"
+  },
+  {
+   "en": "suit",
+   "vi": "Bộ com lê, bộ quần áo (đàn ông)",
+   "pos": "noun"
+  },
+  {
+   "en": "support",
+   "vi": "Sự ủng hộ",
+   "pos": "noun"
+  },
+  {
+   "en": "suppose",
+   "vi": "Giả sử, giả thiết, giả định",
+   "pos": "verb"
+  },
+  {
+   "en": "surprise",
+   "vi": "Sự ngạc nhiên",
+   "pos": "noun"
+  },
+  {
+   "en": "surprised",
+   "vi": "Ngạc nhiên",
+   "pos": "adjective"
+  },
+  {
+   "en": "surprising",
+   "vi": "Làm ngạc nhiên, làm kinh ngạc",
+   "pos": "adjective"
+  },
+  {
+   "en": "survey",
+   "vi": "Cuộc khảo sát, thăm dò",
+   "pos": "noun"
+  },
+  {
+   "en": "sweet",
+   "vi": "Ngọt, ngọt ngào",
+   "pos": "adjective"
+  },
+  {
+   "en": "symbol",
+   "vi": "Vật tượng trưng",
+   "pos": "noun"
+  },
+  {
+   "en": "system",
+   "vi": "Hệ thống, chế độ",
+   "pos": "noun"
+  },
+  {
+   "en": "tablet",
+   "vi": "Máy tính bảng, viên thuốc",
+   "pos": "noun"
+  },
+  {
+   "en": "target",
+   "vi": "Mục tiêu, đích",
+   "pos": "noun"
+  },
+  {
+   "en": "task",
+   "vi": "Công tác, công việc, tác vụ",
+   "pos": "noun"
+  },
+  {
+   "en": "taste",
+   "vi": "Vị, hương vị",
+   "pos": "noun"
+  },
+  {
+   "en": "teaching",
+   "vi": "Sự dạy, sự giảng dạy, sự dạy bảo",
+   "pos": "noun"
+  },
+  {
+   "en": "technology",
+   "vi": "Công nghệ",
+   "pos": "noun"
+  },
+  {
+   "en": "temperature",
+   "vi": "Nhiệt độ",
+   "pos": "noun"
+  },
+  {
+   "en": "term",
+   "vi": "Thuật ngữ",
+   "pos": "noun"
+  },
+  {
+   "en": "thick",
+   "vi": "Dày",
+   "pos": "adjective"
+  },
+  {
+   "en": "thief",
+   "vi": "Kẻ trộm, kẻ cắp",
+   "pos": "noun"
+  },
+  {
+   "en": "thin",
+   "vi": "Mỏng, mảnh",
+   "pos": "adjective"
+  },
+  {
+   "en": "thinking",
+   "vi": "Tư tưởng, ý nghĩ, ý kiến",
+   "pos": "noun"
+  },
+  {
+   "en": "thought",
+   "vi": "Ý nghĩ, sự suy nghĩ",
+   "pos": "noun"
+  },
+  {
+   "en": "throw",
+   "vi": "Ném, quăng",
+   "pos": "verb"
+  },
+  {
+   "en": "tidy",
+   "vi": "Sạch sẽ, ngăn nắp, gọn gàng",
+   "pos": "adjective"
+  },
+  {
+   "en": "tie",
+   "vi": "Ca vát, caravat",
+   "pos": "noun"
+  },
+  {
+   "en": "tip",
+   "vi": "Tiền boa",
+   "pos": "noun"
+  },
+  {
+   "en": "tool",
+   "vi": "Dụng cụ, đồ dùng",
+   "pos": "noun"
+  },
+  {
+   "en": "top",
+   "vi": "Đỉnh, mặt trên cùng, chỗ cao nhất",
+   "pos": "adjective"
+  },
+  {
+   "en": "touch",
+   "vi": "Chạm, đụng, sờ, mó",
+   "pos": "verb"
+  },
+  {
+   "en": "tour",
+   "vi": "Cuộc đi, cuộc đi du lịch",
+   "pos": "noun"
+  },
+  {
+   "en": "tourism",
+   "vi": "Ngành du lịch",
+   "pos": "noun"
+  },
+  {
+   "en": "towel",
+   "vi": "Khăn lau, khăn tắm",
+   "pos": "noun"
+  },
+  {
+   "en": "tower",
+   "vi": "Tháp",
+   "pos": "noun"
+  },
+  {
+   "en": "track",
+   "vi": "Đường ray",
+   "pos": "noun"
+  },
+  {
+   "en": "tradition",
+   "vi": "Truyền thống",
+   "pos": "noun"
+  },
+  {
+   "en": "traditional",
+   "vi": "Truyền thống, theo truyền thống",
+   "pos": "adjective"
+  },
+  {
+   "en": "training",
+   "vi": "Sự dạy dỗ, sự rèn luyện, sự đào tạo",
+   "pos": "noun"
+  },
+  {
+   "en": "transport",
+   "vi": "Sự chuyên chở, sự vận tải",
+   "pos": "noun"
+  },
+  {
+   "en": "traveller",
+   "vi": "Người đi du lịch, người du hành",
+   "pos": "noun"
+  },
+  {
+   "en": "trouble",
+   "vi": "Rắc rối, phiền toái",
+   "pos": "noun"
+  },
+  {
+   "en": "truck",
+   "vi": "Xe tải",
+   "pos": "noun"
+  },
+  {
+   "en": "twin",
+   "vi": "Sinh đôi",
+   "pos": "adjective"
+  },
+  {
+   "en": "typical",
+   "vi": "Tiêu biểu, điển hình",
+   "pos": "adjective"
+  },
+  {
+   "en": "underground",
+   "vi": "Dưới đất, ngầm",
+   "pos": "adjective"
+  },
+  {
+   "en": "understanding",
+   "vi": "Sự hiểu biết, sự am hiểu",
+   "pos": "noun"
+  },
+  {
+   "en": "unfortunately",
+   "vi": "Một cách đáng tiếc, không may",
+   "pos": "adverb"
+  },
+  {
+   "en": "uniform",
+   "vi": "Đồng phục",
+   "pos": "noun"
+  },
+  {
+   "en": "unit",
+   "vi": "Đơn vị",
+   "pos": "noun"
+  },
+  {
+   "en": "united",
+   "vi": "Thống nhất, liên hiệp",
+   "pos": "adjective"
+  },
+  {
+   "en": "unusual",
+   "vi": "Bất thường",
+   "pos": "adjective"
+  },
+  {
+   "en": "user",
+   "vi": "Người dùng, người hay dùng",
+   "pos": "noun"
+  },
+  {
+   "en": "valley",
+   "vi": "Thung lũng",
+   "pos": "noun"
+  },
+  {
+   "en": "van",
+   "vi": "Xe tải nhỏ",
+   "pos": "noun"
+  },
+  {
+   "en": "variety",
+   "vi": "Sự đa dạng, nhiều loại",
+   "pos": "noun"
+  },
+  {
+   "en": "vehicle",
+   "vi": "Xe, xe cộ",
+   "pos": "noun"
+  },
+  {
+   "en": "view",
+   "vi": "Cảnh tượng, quan điểm",
+   "pos": "noun"
+  },
+  {
+   "en": "virus",
+   "vi": "Vi-rút, siêu vi",
+   "pos": "noun"
+  },
+  {
+   "en": "voice",
+   "vi": "Giọng nói, tiếng nói",
+   "pos": "noun"
+  },
+  {
+   "en": "war",
+   "vi": "Chiến tranh",
+   "pos": "noun"
+  },
+  {
+   "en": "washing",
+   "vi": "Sự giặt, việc giặt giũ",
+   "pos": "noun"
+  },
+  {
+   "en": "wave",
+   "vi": "Sóng, làn sóng",
+   "pos": "noun"
+  },
+  {
+   "en": "weak",
+   "vi": "Yếu, yếu ớt",
+   "pos": "adjective"
+  },
+  {
+   "en": "web",
+   "vi": "Mạng, lưới nhện",
+   "pos": "noun"
+  },
+  {
+   "en": "wedding",
+   "vi": "Lễ cưới",
+   "pos": "noun"
+  },
+  {
+   "en": "weight",
+   "vi": "Cân nặng, trọng lượng",
+   "pos": "noun"
+  },
+  {
+   "en": "wet",
+   "vi": "Ẩm ướt, thấm nước, đẫm nước, đầm đìa",
+   "pos": "adjective"
+  },
+  {
+   "en": "wheel",
+   "vi": "Bánh xe",
+   "pos": "noun"
+  },
+  {
+   "en": "while",
+   "vi": "Đồng thời",
+   "pos": "conjunction"
+  },
+  {
+   "en": "whole",
+   "vi": "Toàn bộ, cả",
+   "pos": "adjective"
+  },
+  {
+   "en": "wide",
+   "vi": "Rộng, rộng lớn",
+   "pos": "adjective"
+  },
+  {
+   "en": "wild",
+   "vi": "Hoang dã, dại",
+   "pos": "adjective"
+  },
+  {
+   "en": "wind",
+   "vi": "Gió",
+   "pos": "noun"
+  },
+  {
+   "en": "wish",
+   "vi": "Lời chúc",
+   "pos": "noun"
+  },
+  {
+   "en": "wood",
+   "vi": "Gỗ, củi",
+   "pos": "noun"
+  },
+  {
+   "en": "wooden",
+   "vi": "Bằng gỗ",
+   "pos": "adjective"
+  },
+  {
+   "en": "working",
+   "vi": "Đang làm việc",
+   "pos": "adjective"
+  },
+  {
+   "en": "worry",
+   "vi": "Lo, lo nghĩ",
+   "pos": "verb"
+  },
+  {
+   "en": "worse",
+   "vi": "Xấu hơn, tồi hơn, dở hơn",
+   "pos": "adjective"
+  },
+  {
+   "en": "worst",
+   "vi": "Xấu nhất, tồi nhất, tệ nhất",
+   "pos": "adjective"
+  },
+  {
+   "en": "yet",
+   "vi": "Còn, hãy còn, còn nữa",
+   "pos": "adverb"
+  },
+  {
+   "en": "yours",
+   "vi": "Của bạn, của các bạn",
+   "pos": "pronoun"
+  },
+  {
+   "en": "zero",
+   "vi": "Số không",
+   "pos": "number"
+  }
+ ]
+}

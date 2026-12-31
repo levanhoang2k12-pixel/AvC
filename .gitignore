@@ -1,0 +1,28 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build intermediates and generated releases (not source)
+build/
+dist/
+*.spec.bak
+
+# Local runtime data and logs (never published)
+*.db
+*.db-wal
+*.db-shm
+logs/
+*.log
+
+# Generated static website build (kept out of the source repository)
+website/dist/
+
+# OS noise
+Thumbs.db
+.DS_Store
