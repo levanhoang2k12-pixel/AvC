@@ -18,6 +18,17 @@ Bốn tài liệu đi kèm nằm trong `docs/`:
 | `docs/HUONG-DAN-CAP-NHAT.md` | Muốn lấy mã mới nhất và cập nhật máy đang cài |
 | `docs/HUONG-DAN-PHAT-HANH.md` | Muốn tạo bản phát hành, dựng lại kho từ, publish website |
 
+## Tải nhanh từ GitHub
+
+```
+git clone https://github.com/levanhoang2k12-pixel/AvC.git
+cd AvC
+python -m pip install -r requirements.txt
+run-avc.bat
+```
+
+Không có bản thử giới hạn, không đăng ký tài khoản, không gửi dữ liệu học lên mạng.
+
 ## 1. Chạy ngay từ thư mục này (không cài)
 
 ```
@@ -58,16 +69,15 @@ app/
                      Thẻ từ, Thống kê, Cài đặt)
 data/packs/          sáu gói từ vựng avcpack-1.2.0 (a1..c2.json) — cài offline, không tải gì
 data/LICENSES.md     nguồn gốc + giấy phép của từng từ (bản web: website/dist/du-lieu.html)
-data/raw/            bốn nguồn thô, để dựng lại gói từ
-tools/lexicon/       build_packs.py: dựng data/packs + build/vocab-qc.json từ data/raw
+data/raw/            nguồn thô để dựng lại gói từ; không bắt buộc cho bản chạy
+tools/lexicon/       build_packs.py: dựng data/packs từ nguồn thô
 tools/setup/         install.py, uninstall.py (bộ cài và bộ gỡ thật)
 tools/               check_website.py, sweep_text.py, publish_feed.py, build_setup_zip.py, branding/
 scripts/             avcprobe.py (điều khiển chuột/cửa sổ), verify_mini.py,
                      verify_control_center.py, verify_sync.py, verify_isolation.py, selfcheck.py
 tests/               test_engine.py, test_ipc.py, test_card_drag.py, test_pack_fit.py,
                      test_entrypoints.py
-website/dist/        trang web chính thức + kho đồng bộ công khai (v1/index.json, v1/packs/)
-assets/              logo quả bơ, avc.ico, các kích thước icon
+assets/              logo AvC bo góc, avc.ico, các kích thước icon
 docs/                bốn tài liệu + hướng dẫn phát hành
 ```
 
